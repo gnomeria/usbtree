@@ -863,9 +863,9 @@ dependencies = [
 
 [[package]]
 name = "pci-info"
-version = "0.4.0"
+version = "0.5.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0d55a3a5652c40e1b846e69b8c60a4f3eadee6ecaf0a1ddbb646f7544de449d9"
+checksum = "522f0bdb06feb12f8e107ecd211e9821e448e1f7935b987893b5612a9a070fd4"
 dependencies = [
  "core-foundation",
  "libc",
